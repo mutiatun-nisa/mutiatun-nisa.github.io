@@ -1,0 +1,40 @@
+body {
+    font-family: Arial,  sans-serif;
+    background-color:whitesmoke;
+    margin: 50px;
+}
+
+h1{
+    color:darkslateblue;
+}
+
+h2 {
+    color:rgb(133, 127, 207);
+}
+
+p {
+    font-size: 15px;
+    color:rgb(175, 105, 194);
+}
+
+ul {
+    font-size: 20px;
+    color:rgb(112, 103, 134);
+}
+
+.highlight {
+    background-color: whitesmoke;
+    
+}
+
+img {
+    border-radius: 50px;
+}
+
+#helloButton {
+    background-color: rgb(165, 70, 255);
+    color:aliceblue;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+}
